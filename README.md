@@ -25,11 +25,13 @@ Fitur yang direncanakan dalam pengembangan KantinKita:
 4. **Manajemen Stok:** Pemilik stan dapat menambahkan menu dan memperbarui stok.
 5. **Laporan Penjualan:** Pengelola dapat melihat dan menyaring laporan penjualan berdasarkan tanggal.
 
-## Daftar Berkas Repository
+
+## Struktur Repository
+
+Berikut struktur dokumentasi proyek KantinKita:
 
 ```text
-uts-kantinkita-23312109/
-│
+KantinKita/
 ├── README.md
 └── docs/
     ├── visi-produk.md
@@ -41,9 +43,24 @@ uts-kantinkita-23312109/
     └── acceptance-criteria.md
 ```
 
-*Catatan: Folder dan berkas dokumentasi di atas merupakan struktur yang direncanakan dan akan dibuat pada tahap pengerjaan selanjutnya.*
+## Dokumentasi Proyek
+
+| Dokumen                    | Keterangan                                        |
+|----------------------------|---------------------------------------------------|  
+| visi-produk.md             | Menjelaskan visi dan tujuan produk                |
+| ruang-lingkup.md           | Menjelaskan batasan pengembangan                  |
+| pengguna.md                | Menjelaskan profil pengguna                       |
+| kebutuhan-fungsional.md    | Menjelaskan fitur sistem                          |
+| kebutuhan-nonfungsional.md | Menjelaskan kualitas sistem                       |
+| user-stories.md            | Menjelaskan kebutuhan dari sudut pandang pengguna |
+| acceptance-criteria.md     | Menjelaskan kriteria penerimaan fitur             |
 
 ## Identitas Peserta
+
 - Kode Peserta: 23312109
-- Proyek: KantinKita
-- Mata Kuliah: Proyek Perangkat Lunak
+- Nama Proyek: KantinKita
+- Repository: KantinKita
+
+## Pengembangan
+
+Proyek KantinKita dikembangkan secara bertahap dengan memanfaatkan GitHub untuk pengelolaan repository, Issues, dokumentasi, dan riwayat perubahan kode.
