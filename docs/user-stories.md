@@ -50,6 +50,34 @@ Sebagai pengelola, saya ingin melihat laporan penjualan harian agar dapat memant
 ### US-13 – Menyaring Laporan
 Sebagai pengelola, saya ingin menyaring laporan berdasarkan tanggal agar dapat memeriksa penjualan pada periode tertentu.
 
+
+## Prioritas dan Keterkaitan GitHub Issues
+
+Daftar berikut menunjukkan hubungan user stories dengan kebutuhan yang telah dicatat pada GitHub Issues.
+
+| User Story                       | GitHub Issue | Prioritas |
+| US-01 Login Kasir                | #1           | Tinggi |
+| US-02 Melihat Menu               | #2           | Sedang |
+| US-03 Mencatat Transaksi         | #5           | Tinggi |
+| US-04 Memperbarui Status Pesanan | #12          | Tinggi |
+| US-05 Mencari Menu               | #3           | Sedang |
+| US-06 Membuat Preorder           | #9           | Tinggi |
+| US-07 Memilih Waktu Pengambilan  | #10          | Sedang |
+| US-08 Melihat Status Pesanan     | #11          | Tinggi |
+| US-09 Melihat Riwayat Pesanan    | #19          | Sedang |
+| US-10 Menambahkan Menu           | #13          | Sedang |
+| US-11 Memperbarui Stok           | #14          | Tinggi |
+| US-12 Melihat Laporan Penjualan  | #16          | Tinggi |
+| US-13 Menyaring Laporan          | #17          | Sedang |
+
+## Catatan Pengembangan
+
+- User stories menjadi dasar pengembangan fitur.
+- Setiap user story memiliki keterkaitan dengan kebutuhan pada GitHub Issues.
+- Prioritas digunakan untuk membantu menentukan urutan pengerjaan.
+- Perubahan kebutuhan harus diperbarui pada dokumentasi dan Issue terkait.
+
+
 ## Penutup
 
 User stories ini menjadi dasar dalam menentukan kebutuhan dan pengembangan fitur KantinKita berdasarkan kebutuhan setiap pengguna.
